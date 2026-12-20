@@ -85,6 +85,8 @@
 &kp LEFT_SHIFT    &none         &none         &none         &kp SEMICOLON  &none       &none   &kp APOS      &kp GRAVE  &trans            &trans             &mt RIGHT_SHIFT SLASH
 &trans            &trans        &trans        &trans        &trans         &trans      &trans  &trans                                                        &trans
             >;
+
+            sensor-bindings = <&inc_dec_kp K_VOLUME_DOWN K_VOLUME_UP>;
         };
 
         ARROW {
